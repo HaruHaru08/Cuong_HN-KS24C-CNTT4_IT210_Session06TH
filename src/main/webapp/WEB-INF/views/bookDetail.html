@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<th:block th:replace="layout/layout :: navbar"></th:block>
+<table border="1" cellpadding="0" cellspacing="10" th:width="100%" th:height="100px">
+    <thead>
+        <tr>
+            <th>Mã Sách</th>
+            <th>Tên Sách</th>
+            <th>Tác Giả</th>
+            <th>Giá Tiền</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td th:text="${book.id}"></td>
+            <td th:text="${book.bookName}"></td>
+            <td th:text="${book.author}"></td>
+            <td th:text="${book.price}"></td>
+        </tr>
+    </tbody>
+</table>
+<th:block th:replace="layout/layout :: footer"></th:block>
+</body>
+</html>
